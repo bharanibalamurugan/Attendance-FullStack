@@ -44,10 +44,10 @@ export function ResetPassword() {
           animate={{ opacity: 1, scale: 1 }}
           className="w-full max-w-md bg-white/80 backdrop-blur-xl rounded-3xl shadow-2xl p-8 text-center border border-white/50 relative z-10"
         >
-          <motion.div
+          <motion. div
             initial={{ scale: 0 }}
             animate={{ scale: 1, rotate: [0, 10, -10, 0] }}
-            transition={{ type: "spring", duration: 0.6 }}
+            transition={  { type: "spring", duration: 0.6 }}
             className="inline-flex items-center justify-center w-24 h-24 bg-green-100 rounded-full mb-6 shadow-green-200/50 shadow-lg"
           >
             <CheckCircle className="w-12 h-12 text-green-600" />
